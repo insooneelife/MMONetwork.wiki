@@ -1,0 +1,1 @@
+1. if clients are more than 800, replicate data excess 100000 byte.
